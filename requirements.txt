@@ -1,0 +1,22 @@
+# Celvios Growth Engine - Dependencies
+# =====================================
+
+# Web Framework
+flask>=3.0.0
+
+# X/Twitter API
+tweepy>=4.14.0
+
+# AI - Claude
+anthropic>=0.39.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Utilities
+requests>=2.31.0
+rich>=13.0.0
+
+
+
+
